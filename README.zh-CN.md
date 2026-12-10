@@ -1,0 +1,17 @@
+# Rick Technology Addon 简体中文
+
+[English](README.md) · [下载](../../releases)
+
+这是为 [zzydd 的 Rick Technology](https://github.com/zzydd/Rick-Technology-Mod) 制作的非官方附属，灵感来自《瑞克与莫蒂》。
+
+- 绑定实体或玩家，选中后用下一次开门前往目标的当前位置。
+- 已收费的门在双方均未发生实际穿越时关闭，可退回符合条件的电量或传送液。
+- 普通坐标出口遇到遮挡时尝试上移，减少传送门嵌入地形的情况。
+- 置顶路径点后用快捷键打开紧急门，满足条件的自由落体中可朝正下方开门自救。
+- 安装对应版本的 Ping Wheel 后，可用方块或实体标点作为下一次开门的目标。
+- 装配自动补液、虚空相位、跨维锚定等升级模块，探索平行宇宙。
+- 用瑞克的绿枪或邪恶莫蒂的黄枪访问瑞城，探索不同穹顶并与居民交易。
+
+在 [Releases](../../releases) 选择与 Minecraft 版本及加载器匹配的预发行。1.20.1 Forge 使用 Java 17，1.21.1 NeoForge 使用 Java 21。两条 Release 各自列出所需的原作者本体 1.0.1 提交和构建指引。专用服与客户端安装同一套本体和附属。BTC 与 Ping Wheel 均为可选。
+
+本体作者为 zzydd，附属作者为ハト，由 OpenAI Codex 协助。详见[瑞克科技非商业源码许可 1.0](LICENSE)及[第三方署名](THIRD_PARTY_NOTICES.txt)。
