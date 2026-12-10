@@ -20,7 +20,7 @@ Rick Technology Addon is an unofficial expansion for [Rick Technology by zzydd](
 
 ## Installation
 
-These No Voice releases retain gameplay and other sound effects while omitting the Citadel resident and Rick Prime voice recordings.
+The 1.20.1 Forge No Voice pre-release is available. The 1.21.1 NeoForge build is on hold while a menu bug is being tested. The No Voice build retains gameplay and other sound effects while omitting the Citadel resident and Rick Prime voice recordings.
 
 | Minecraft and loader | Java | Required Rick Technology build |
 | --- | --- | --- |
