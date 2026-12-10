@@ -20,14 +20,21 @@ Rick Technology Addon is an unofficial expansion for [Rick Technology by zzydd](
 
 ## Installation
 
-The 1.20.1 Forge No Voice pre-release is available. The 1.21.1 NeoForge build is on hold while a menu bug is being tested. The No Voice build retains gameplay and other sound effects while omitting the Citadel resident and Rick Prime voice recordings.
+Both No Voice pre-releases are available. The NeoForge build fixes returning from Upgrades to Portal Gun Control and removes overlapping faces below the green gun’s mounted energy core. Both builds retain gameplay and other sound effects while omitting the Citadel resident and Rick Prime voice recordings.
 
 | Minecraft and loader | Java | Required Rick Technology build |
 | --- | --- | --- |
 | 1.20.1 Forge 47.4.x | 17 | 1.0.1 from [zzydd/9c12dcf](https://github.com/zzydd/Rick-Technology-Mod/tree/9c12dcfff1c464c642ffe82d54052690bcc4aee2) |
 | 1.21.1 NeoForge 21.1.244 | 21 | 1.0.1 from [zzydd/30ecbf2](https://github.com/zzydd/Rick-Technology-Mod/tree/30ecbf2e8fcc22bee507cc1114581128c84c7f67) |
 
-Choose the matching [pre-release](../../releases) and follow its links to the original author's build instructions. Install the same base mod and add-on release on the client and dedicated server. Beyond the Curve 0.0.1 and [Ping Wheel 1.12.1](https://modrinth.com/mod/ping-wheel/versions) are optional.
+Choose the matching [pre-release](../../releases) and follow its links to the original author's build instructions. Install the same base mod and add-on release on the client and dedicated server. Beyond the Curve 0.0.1 is optional.
+
+### Optional Ping Wheel integration
+
+- [Minecraft 1.20.1 Forge – Ping Wheel 1.12.1](https://modrinth.com/mod/ping-wheel/version/OIvI752z) uses **Ping-Wheel-1.12.1-forge-1.20.1.jar**.
+- [Minecraft 1.21.1 NeoForge – Ping Wheel 1.12.1](https://modrinth.com/mod/ping-wheel/version/Ayj3A9qT) uses **Ping-Wheel-1.12.1-neoforge-1.21.1.jar**.
+
+For multiplayer, install the matching file on the client and server. Ping a target and fire a normal portal within three seconds by default.
 
 ## Credits and license
 

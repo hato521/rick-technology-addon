@@ -12,6 +12,13 @@
 - 装配自动补液、虚空相位、跨维锚定等升级模块，探索平行宇宙。
 - 用瑞克的绿枪或邪恶莫蒂的黄枪访问瑞城，探索不同穹顶并与居民交易。
 
-[Releases](../../releases) 目前提供 Minecraft 1.20.1 Forge 无语音预发行。1.21.1 NeoForge 正在复测菜单问题，暂缓发布。1.20.1 Forge 使用 Java 17，1.21.1 NeoForge 使用 Java 21。可用的 Release 会列出所需的原作者本体 1.0.1 提交和构建指引。专用服与客户端安装同一套本体和附属。BTC 与 Ping Wheel 均为可选。
+[Releases](../../releases) 提供 Minecraft 1.20.1 Forge 和 1.21.1 NeoForge 无语音预发行。NeoForge 版修复了升级页返回时断连，以及绿枪装配杀伤模块后底座闪烁。1.20.1 Forge 使用 Java 17，1.21.1 NeoForge 使用 Java 21。可用的 Release 会列出所需的原作者本体 1.0.1 提交和构建指引。专用服与客户端安装同一套本体和附属。BTC 为可选。
+
+### 可选的 Ping Wheel 标点联动
+
+- [1.20.1 Forge 下载](https://modrinth.com/mod/ping-wheel/version/OIvI752z) 使用 **Ping-Wheel-1.12.1-forge-1.20.1.jar**。
+- [1.21.1 NeoForge 下载](https://modrinth.com/mod/ping-wheel/version/Ayj3A9qT) 使用 **Ping-Wheel-1.12.1-neoforge-1.21.1.jar**。
+
+联机时客户端和服务端安装同一文件，默认在标点后 3 秒内以普通传送模式开门。
 
 本体作者为 zzydd，附属作者为ハト，由 OpenAI Codex 协助。详见[瑞克科技非商业源码许可 1.0](LICENSE)及[第三方署名](THIRD_PARTY_NOTICES.txt)。
