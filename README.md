@@ -20,7 +20,7 @@ Rick Technology Addon is an unofficial expansion for [Rick Technology by zzydd](
 
 ## Installation
 
-Both No Voice pre-releases are available. The NeoForge build fixes returning from Upgrades to Portal Gun Control and removes overlapping faces below the green gun’s mounted energy core. Both builds retain gameplay and other sound effects while omitting the Citadel resident and Rick Prime voice recordings.
+The current No Voice pre-releases are [1.20.1 Forge sync.3](../../releases/tag/v1.5.1beta5-forge-sync.3-no-voice) and [1.21.1 NeoForge sync.3](../../releases/tag/v1.5.1beta5-neoforge-sync.3-no-voice). Both fix expedition returns with Traveler's Backpack and large stacks. The Citadel resident and Rick Prime voice events use silence while subtitles, dialogue timing, and other sound effects are preserved.
 
 | Minecraft and loader | Java | Required Rick Technology build |
 | --- | --- | --- |
