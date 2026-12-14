@@ -12,7 +12,7 @@
 - 装配自动补液、虚空相位、跨维锚定等升级模块，探索平行宇宙。
 - 用瑞克的绿枪或邪恶莫蒂的黄枪访问瑞城，探索不同穹顶并与居民交易。
 
-[Releases](../../releases) 提供 Minecraft 1.20.1 Forge 和 1.21.1 NeoForge 无语音预发行。NeoForge 版修复了升级页返回时断连，以及绿枪装配杀伤模块后底座闪烁。1.20.1 Forge 使用 Java 17，1.21.1 NeoForge 使用 Java 21。可用的 Release 会列出所需的原作者本体 1.0.1 提交和构建指引。专用服与客户端安装同一套本体和附属。BTC 为可选。
+当前提供 [Minecraft 1.20.1 Forge sync.3](../../releases/tag/v1.5.1beta5-forge-sync.3-no-voice) 和 [Minecraft 1.21.1 NeoForge sync.3](../../releases/tag/v1.5.1beta5-neoforge-sync.3-no-voice) 无语音预发行。两版均修复旅行者背包和大堆叠导致的远征返程问题。Forge 使用 Java 17，NeoForge 使用 Java 21。各发行页列出了所需的原作者本体 1.0.1 提交和构建方法。专用服与客户端安装同一套本体和附属，BTC 可选。
 
 ### 可选的 Ping Wheel 标点联动
 
