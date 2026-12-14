@@ -42,3 +42,13 @@ Original Rick Technology mod by **zzydd**. Add-on by **ハト**, with OpenAI Cod
 
 The add-on follows the [Rick Technology Noncommercial Source-Available License 1.0](LICENSE). Third-party assets retain their applicable terms. See the [third-party notices](THIRD_PARTY_NOTICES.txt).
 
+## Bug reports
+
+Report bugs by [email at yufeif765@gmail.com](mailto:yufeif765@gmail.com) or by [direct message on Bilibili (mainland China)](https://bili2233.cn/B6XkjNz).
+
+Please include either of the following:
+
+1. **A reproduction video, a detailed written description, and your mod list with versions.** If you use a modpack, include its name and version if available.
+2. **A complete startup log and a written description.** Attach the full log from the same run (usually `logs/latest.log`), from startup through the issue. Include the crash report if one was generated. For multiplayer issues, client and server logs can both help.
+
+Describe the steps, the expected and actual results, and how often it happens. Include the Minecraft, Forge or NeoForge, base mod, and add-on versions. Say whether you were in single-player, on a LAN world, or on a dedicated server. You can redact tokens and private server addresses while keeping error messages and stack traces intact.
